@@ -2258,6 +2258,14 @@ html:not(#ds) main h1:not(.hero-reveal) {
   text-wrap: pretty;
 }
 
+.hero-text a {
+  color: inherit;
+}
+
+.hero-text a:hover,
+.hero-text a:focus-visible {
+  color: var(--red);
+}
 /* ---------- Join Us values card: lighter subtitle ----------
    The three values sit on one quiet italic line under the heading, like the landing keywords,
    so the card no longer stacks a second bold two-line heading above its paragraph.
