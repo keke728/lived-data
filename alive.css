@@ -2282,3 +2282,6 @@ html:not(#ds) main h1:not(.hero-reveal) {
   color: rgba(255, 255, 255, 0.82);
   white-space: nowrap;
 }
+
+/* Two apply buttons (INFO and CS) sit side by side and wrap on narrow screens. */
+.join-phd-programs { display: inline-flex; flex-wrap: wrap; gap: 10px; }
